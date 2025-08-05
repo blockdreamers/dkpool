@@ -1,0 +1,48 @@
+{
+  "name": "dex-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "find-eth-usdc-pool": "node scripts/find-eth-usdc-pool.js",
+    "verify-pool": "node scripts/verify-pool.js",
+    "check-pool-tokens": "node scripts/check-pool-tokens.js",
+    "deploy-dkp-token": "node scripts/deploy-dkp-token.js",
+    "deploy-dkp-token-hardhat": "npx hardhat run scripts/deploy-dkp-token-hardhat.js --network sepolia",
+    "create-dkp-usdc-pool-hardhat": "npx hardhat run scripts/create-dkp-usdc-pool-hardhat.js --network sepolia",
+    "add-more-liquidity": "npx hardhat run scripts/add-more-liquidity.js --network sepolia",
+    "add-liquidity-eth": "npx hardhat run scripts/add-liquidity-with-eth.js --network sepolia",
+    "check-dkp-balance": "npx hardhat run scripts/check-dkp-balance.js --network sepolia",
+    "transfer-dkp": "npx hardhat run scripts/transfer-dkp-to-wallet.js --network sepolia",
+    "add-liquidity-usdc": "npx hardhat run scripts/add-liquidity-with-usdc.js --network sepolia",
+    "add-usdc-to-pool": "npx hardhat run scripts/add-usdc-to-pool.js --network sepolia",
+    "create-dkp-usdc-pool": "node scripts/create-dkp-usdc-pool.js"
+  },
+  "dependencies": {
+    "@rainbow-me/rainbowkit": "^2.2.8",
+    "@tanstack/react-query": "^5.84.1",
+    "dotenv": "^17.2.1",
+    "next": "15.4.5",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "viem": "^2.33.2",
+    "wagmi": "^2.16.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.5",
+    "hardhat": "^2.26.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
